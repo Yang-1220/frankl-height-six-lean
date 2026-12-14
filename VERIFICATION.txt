@@ -1,0 +1,12 @@
+Independent clean replay of the companion sources, 2026-12-14 UTC.
+31 modules; warnings treated as errors; both manifest and source hashes match.
+
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+3ae2878a467b10702a254d637f1776dd7aa51f424d264cdc176089ee0761f201  FranklHeightSix.lean
+lean -DwarningAsError=true -o <clean-dir>/FranklHeightSix.olean FranklHeightSix.lean
+FranklHeightSix.strict_majority.{u} {α : Type u} (G : List (α → Prop)) (hne : G ≠ []) (hd : G.Nodup)
+  (hmember : ∀ (A : α → Prop), A ∈ G → ∃ x, A x)
+  (hunion : ∀ (A : α → Prop), A ∈ G → ∀ (B : α → Prop), B ∈ G → (fun x => A x ∨ B x) ∈ G)
+  (hheight : FranklGenerators.NoSeven fun R => R ∈ G) : ∃ x, G.length < 2 * FranklProfile.occ (fun y A => A y) G x
+'FranklHeightSix.strict_majority' depends on axioms: [propext, Classical.choice, Quot.sound]
+FULL CLEAN REPLAY EXIT 0
